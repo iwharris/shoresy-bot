@@ -62,9 +62,9 @@ export const chirps1 = [
     'Fuck you, <%= name1 %>! I slipped one past your mom, too. Her prego farts smell like hot dog water!',
     "Fuck you, <%= name1 %>, I talked your mom into a three-way with our midwife and she gassed us both out of the room. I'm fuckin' humiliated!",
     "Fuck you, <%= name1 %>, your mom wants to name the baby after the place it was conceived. Can't wait to meet Martha's Vineyard Shore.",
-    "<%= name1 %>, you are such a fucking puggle!",
+    '<%= name1 %>, you are such a fucking puggle!',
     "Fuck you, <%= name1 %>! Your mom got us banned from Canada's Wonderland for trying to give me a tug on Top Gun!",
-    "Hey, smile for the camera, you fucking loser!",
+    'Hey, smile for the camera, you fucking loser!',
     `<%= name1 %>, get the mozza burger out of your mouth, you fuckin' fatso!`,
 ];
 
@@ -107,19 +107,25 @@ export const lines = [
 ];
 
 // northwest territories
-export const northwestTerritories = [
-    "Northwest Terribles!",
-];
+export const northwestTerritories = ['Northwest Terribles!'];
 
 // teamwork chain
-export const teamwork1 = ["Hey, you wanna talk about teamwork, <%= name1 %>? I took your mom to Medieval Times and me and the Green knight took her down after at Best Western."];
-export const teamwork2 = ["Fuck you, <%= name1 %>! I took your mom the next weekend and me and the Blue Knight showed her a real sword fight!"];
+export const teamwork1 = [
+    'Hey, you wanna talk about teamwork, <%= name1 %>? I took your mom to Medieval Times and me and the Green knight took her down after at Best Western.',
+];
+export const teamwork2 = [
+    'Fuck you, <%= name1 %>! I took your mom the next weekend and me and the Blue Knight showed her a real sword fight!',
+];
 
 // slices chain
-export const slices2 = [`Holy fuck, <%= name1 %>, you look like you love a good slice. Did you get axed from the show and just start hammering slices or what? If the Cup was a slice, you think you'd work a little harder, you fuckin' pizza face?`];
+export const slices2 = [
+    `Holy fuck, <%= name1 %>, you look like you love a good slice. Did you get axed from the show and just start hammering slices or what? If the Cup was a slice, you think you'd work a little harder, you fuckin' pizza face?`,
+];
 
 // wonderland chain
-export const wonderland2 = ["Fuck you, <%= name1 %>! Took your mom the weekend before and she asked me to diddle her on Drop Tower!"];
+export const wonderland2 = [
+    'Fuck you, <%= name1 %>! Took your mom the weekend before and she asked me to diddle her on Drop Tower!',
+];
 
 // camera chain
 export const camera2 = ["Hey, this one's a video, you piece of shit!"];

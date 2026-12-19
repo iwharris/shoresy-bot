@@ -3,6 +3,9 @@
   "version": "1.0.1",
   "description": "A bot that chirps redditors with quotes from our favorite Letterkenny character",
   "main": "dist/index.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev": "nodemon",
     "build": "tsc",
@@ -11,7 +14,8 @@
     "stop": "forever stopall",
     "forever": "forever",
     "start:production": "NODE_ENV=production npm run start",
-    "test": "echo \"Shoresy wouldn't write tests; give yer balls a tug!\" && exit 0"
+    "test": "echo \"Shoresy wouldn't write tests; give yer balls a tug!\" && exit 0",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -31,22 +35,40 @@
   },
   "homepage": "https://github.com/iwharris/shoresy-bot#readme",
   "dependencies": {
-    "@sentry/node": "^5.6.2",
-    "dotenv": "^8.1.0",
-    "forever": "^1.0.0",
-    "lodash": "^4.17.21",
-    "nodemon": "^1.19.1",
-    "snoowrap": "^1.19.0",
-    "typescript": "^3.5.3",
-    "winston": "^3.2.1"
+    "@sentry/node": "^11.28.0",
+    "dotenv": "^8.6.0",
+    "forever": "^4.0.3",
+    "lodash": "^4.18.1",
+    "nodemon": "^3.1.14",
+    "typescript": "~5.9",
+    "winston": "^3.19.0"
   },
   "devDependencies": {
-    "@types/lodash": "^4.14.137",
-    "@types/node": "^12.7.2",
-    "eslint": "^6.2.2",
-    "eslint-config-prettier": "^6.1.0",
-    "eslint-plugin-prettier": "^3.1.0",
-    "prettier": "1.18.2",
-    "ts-node": "^8.3.0"
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "ts-node": "^10.9.2",
+    "typescript-eslint": "^8.76.0"
+  },
+  "overrides": {
+    "forever-monitor": {
+      "chokidar": "^3.6.0"
+    },
+    "optimist": {
+      "minimist": "^1.2.8"
+    },
+    "utile": {
+      "rimraf": "2.2.8"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.19"
+    },
+    "broadway": {
+      "nconf": "^0.13.0"
+    }
   }
 }
