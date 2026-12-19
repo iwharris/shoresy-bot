@@ -12,6 +12,8 @@ The bot is [live on Reddit](https://reddit.com/u/shoresy___bot) and has been ver
 
 ## Installation
 
+Requires Node.js 20.19 or newer.
+
 ```bash
 git clone git@github.com:iwharris/shoresy-bot.git shoresy-bot
 
