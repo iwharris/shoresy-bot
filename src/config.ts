@@ -36,7 +36,7 @@ export default {
             'remindmebot',
             'ClickableLinkBot',
             '[deleted]',
-            'AutoModerator'
+            'AutoModerator',
             // Bot's own name will be appended to this list
         ].map((b) => b.toLowerCase()),
     },

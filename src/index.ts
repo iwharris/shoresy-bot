@@ -16,7 +16,7 @@ const subreddits = watcher.subreddits;
 async function fetchParentComments(commentId: string, maxDepth: number = Infinity): Promise<RedditThing[]> {
     maxDepth -= 1;
     const comment = await reddit.getThing(commentId);
-    return !(maxDepth  && comment.parent_id && comment.parent_id.startsWith(TypePrefix.COMMENT))
+    return !(maxDepth && comment.parent_id && comment.parent_id.startsWith(TypePrefix.COMMENT))
         ? [comment]
         : [comment, ...(await fetchParentComments(comment.parent_id, maxDepth))];
 }
@@ -24,7 +24,7 @@ async function fetchParentComments(commentId: string, maxDepth: number = Infinit
 function getLastShoresyCommentText(myName: string, comments: RedditThing[]): string | undefined {
     const secondComment = comments[1];
 
-    if (secondComment&& secondComment.author.toLowerCase() === 'Shoresy___Bot'.toLowerCase()) {
+    if (secondComment && secondComment.author.toLowerCase() === 'Shoresy___Bot'.toLowerCase()) {
         return util.filterText(secondComment.body || '', [['\n', '']]);
     }
 }
@@ -59,7 +59,6 @@ async function main() {
                 const handled = comments
                     .filter((c) => !util.isBlacklistedRedditor(c.author, blacklist))
                     .map(async (c) => {
-                        
                         const authorLowercaseName = c.author.toLowerCase();
                         const body = util.filterText(c.body || '', [['\n', '']]);
                         const authorLinkName = util.linkName(c.author);
